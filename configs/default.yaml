@@ -1,0 +1,7 @@
+seed: 7
+n_samples: 800
+n_features: 48
+n_classes: 3
+test_size: 0.25
+report_path: reports/diagnosis_report.json
+
